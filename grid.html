@@ -1,0 +1,71 @@
+<style>
+    .container{
+        background-color: #C4ECF9;
+        display: grid;
+        grid-template-rows:1fr 3fr 1fr;
+    }
+    .header{
+        background-color: #03BFB2;
+        border-radius: 30px;
+        margin: 5px;
+        text-align: center;
+    }
+    .middle{
+        margin: 5px;
+        display: grid;
+        grid-template-columns:1fr 3fr;
+    }
+    .box_1{
+        background-color: #63C562;
+        margin: 5px;
+        text-align: center;
+        text-align:bottom;
+        align-items: end;
+    }
+    .box_2{
+        display: grid;
+        grid-template-rows: 3fr 1fr;
+        background-color: #F9AF4C;
+        text-align: center;
+    }
+    .subbox{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        text-align: center;
+        
+    }
+    .b1{
+        margin:3px;
+        background-color: #EBC346;
+        text-align: center;
+    
+        height: 100px;
+    }
+    .footer{
+        background-color:#03BFB2;
+        margin:5px;
+        text-align: center;
+    }
+
+</style>
+<div class = "container">
+    <div class = "header">
+        <p>Header</p>
+    </div>
+    <div class ="middle">
+        <div class ="box_1">
+            <p>Aside</p>
+        </div>
+        <div class = "box_2">
+            <p>Article</p>
+            <div class = "subbox">
+                <div class = "b1">Image</div>
+                <div class = "b1">Image</div>
+                <div class = "b1">Image</div>
+            </div>
+        </div>
+    </div>
+    <div class = "Footer">
+        <p>Footer</p>
+    </div>
+</div>
